@@ -1,3 +1,4 @@
+<div align="center">
 
 # GAJANAN KHARCHE
 
@@ -18,12 +19,12 @@
 
 <br>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gajukharche1&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=fafafa&icon_color=fafafa&text_color=a1a1aa" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=gajukharche1&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=fafafa&icon_color=fafafa&text_color=a1a1aa" />
 <img height="165" src="https://streak-stats.demolab.com/?user=gajukharche1&hide_border=true&background=0a0a0a&stroke=27272a&ring=fafafa&fire=fafafa&currStreakLabel=fafafa&sideLabels=a1a1aa&dates=52525b&currStreakNum=fafafa&sideNums=fafafa" />
 
 <br>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=gajukharche1&hide_border=true&bg_color=0a0a0a&color=fafafa&line=fafafa&point=fafafa&area=true&area_color=1c1c1f&hide_title=true" />
+<img width="98%" src="https://github-readme-activity-graph-sigma.vercel.app/graph?username=gajukharche1&hide_border=true&bg_color=0a0a0a&color=fafafa&line=fafafa&point=fafafa&area=true&area_color=1c1c1f&hide_title=true" />
 
 <br><br>
 
