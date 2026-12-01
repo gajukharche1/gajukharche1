@@ -1,27 +1,7 @@
-## Hi there 👋
 
-<!--
-**gajukharche1/gajukharche1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# GAJANAN KHARCHE
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-Digital marketer turned Vibe coder — SEO, Google Ads, and WordPress by trade; exploring headless CMS, React/Next.js, and AI-powered workflows on the side. Sr. Digital Marketing Executive @ Ipsense Consultancy.
-
-
-<div align="center">
-
-# GK
-
-**Full-stack web developer · building modern web apps from Pune**
+**Digital marketer turned Vibe coder — SEO, Google Ads, and WordPress by trade; exploring headless CMS, React/Next.js, and AI-powered workflows on the side. Sr. Digital Marketing Executive @ Ipsense Consultancy.· building modern web apps from Pune**
 
 <br>
 
